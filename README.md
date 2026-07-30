@@ -1,21 +1,21 @@
- 💬 Community Detection and Trending Topics Explorer
+  Community Detection and Trending Topics Explorer
 
 This is a **Streamlit** web app for uploading network data, detecting communities using the **Louvain algorithm**, identifying key influencers, and exploring trending topics discussed within those communities.
 
 
 
- 🚀 Features
+  Features
 
-- 📂 Upload your edgelist CSV file
-- 🧠 Detect communities with the **Louvain algorithm**
-- 🌟 Identify top influencers in each community using centrality measures
-- 🔍 Search communities by keywords/topics
-- 📈 View trending topics globally and per community
-- 🗺 Visualize the network with color-coded communities
+-  Upload your edgelist CSV file
+-  Detect communities with the **Louvain algorithm**
+-  Identify top influencers in each community using centrality measures
+-  Search communities by keywords/topics
+-  View trending topics globally and per community
+-  Visualize the network with color-coded communities
 
 ---
 
- 📂 Input Format
+ Input Format
 
 Upload a **CSV file** with the following required columns:
 
@@ -35,7 +35,7 @@ Alice,Eve,AI Safety,1
 Charlie,Dave,Quantum Computing,3
 
 
-📊 How It Works
+ How It Works
 
 - Graph Construction: Builds a networkx graph from your CSV.
 
